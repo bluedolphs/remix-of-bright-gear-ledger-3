@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797157333294,
+      "tag": "0000_restore_data_awal",
+      "breakpoints": true
+    }
+  ]
 }
